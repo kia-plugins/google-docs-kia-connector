@@ -1,9 +1,10 @@
 # Google Docs connector for KIAgent
 
-Indexes your Google Drive into your local KIAgent digital memory: native
+Indexes your Google Drive into your local [KIAgent](https://localkiagent.com/) digital memory: native
 Google Docs become markdown documents, and the files around them (PDFs,
 Office files, text, images) are extracted or OCR'd by the platform — all
 kept in sync automatically.
+[Connect KIAgent to Claude or ChatGPT](https://localkiagent.com/connect).
 
 ## Install
 
